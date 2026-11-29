@@ -1,0 +1,4 @@
+{
+  "_readme": "Testimonials. NOTHING renders unless an entry has approved: true. Do not add a quote until the person has given permission in writing; record where that permission came from in 'permission'. Fields: quote, name, role, org, event (DMC 2025, DMC 2026, MAN Sessions), approved (true/false), permission (note on who approved and when). Pages ask for entries with data-testimonials=\"all\" or a data-event filter such as data-event=\"DMC 2026\". TODO(michael): collect permissioned quotes.",
+  "entries": []
+}

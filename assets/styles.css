@@ -1020,3 +1020,28 @@ a.nav-brand{text-decoration:none}
 .jconsent a{color:var(--te);text-decoration:underline}
 .jconsent.bad label{color:#b3361f}
 .jconsent-err{margin:8px 0 0;font-size:13px;font-weight:600;color:#b3361f}
+
+/* ── Move-on-2027: hero note, 3-stat bar, next session, DMC 2027 card, testimonials ── */
+.hero-note{font-size:14px;color:rgba(244,239,230,.78);margin:-28px 0 40px;max-width:520px;line-height:1.6}
+.stats-bar-inner.s3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.stats-bar-inner.s3{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.stats-bar-inner.s3{grid-template-columns:1fr}}
+.next-sess{background:var(--ob);color:var(--cr);padding:40px 48px}
+.next-sess-in{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.next-sess .ns-lbl{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#4fb3a9;margin-bottom:6px}
+.next-sess .ns-title{font-size:clamp(20px,2.6vw,30px);font-weight:800;line-height:1.2}
+.next-sess .ns-meta{font-size:14px;color:rgba(244,239,230,.72);margin-top:6px}
+.dmc27-card{margin-top:28px;border:1px solid rgba(28,28,28,.14);background:#fff;padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.dmc27-card h3{font-size:22px;font-weight:800;color:var(--ob);margin:0 0 6px}
+.dmc27-card p{font-size:15px;line-height:1.6;color:rgba(28,28,28,.78);margin:0;max-width:560px}
+.tm-sec{padding:56px 48px;background:var(--cr)}
+.tm-sec .c{max-width:1120px;margin:0 auto}
+.tm-sec h2{font-size:clamp(22px,3vw,32px);font-weight:800;margin:0 0 24px;color:var(--ob)}
+.tm-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.tm{margin:0;background:#fff;border-left:4px solid var(--te);padding:20px 22px}
+.tm blockquote{margin:0 0 12px;font-size:16px;line-height:1.6;color:var(--ob)}
+.tm figcaption{font-size:13px;font-weight:700;color:rgba(28,28,28,.72)}
+@media(max-width:768px){.next-sess,.tm-sec{padding-left:24px;padding-right:24px}.dmc27-card{padding:22px}}
+.next-sess [hidden],.tm-sec[hidden]{display:none!important}
+.hero-h1.hero-h1-s{font-size:clamp(36px,8vw,110px);line-height:.95}
+@media(max-width:900px){.stats-bar-inner.s3 .si{text-align:left!important;border-right:none;border-bottom:1px solid rgba(28,28,28,.1)}.stats-bar-inner.s3 .si:last-child{border-bottom:none}}
