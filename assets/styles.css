@@ -1057,3 +1057,9 @@ a.nav-brand{text-decoration:none}
 .arch-ph span{font-size:15px;color:rgba(28,28,28,.78)}
 .arch-ph a{color:#236963;font-weight:700}
 @media(max-width:768px){.arch-banner,.arch-sec{padding-left:24px;padding-right:24px}}
+.proof-list{list-style:none;padding:0;margin:0;display:grid;gap:12px;font-size:17px;line-height:1.5;color:var(--ob)}
+.proof-list strong{font-size:28px;font-weight:900;color:var(--te);margin-right:8px}
+.opp-list{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.opp{background:#fff;border-left:4px solid var(--te);padding:18px 22px}
+.opp h3{margin:0 0 6px;font-size:19px}.opp h3 a{color:var(--ob)}
+.opp p{margin:4px 0 0;font-size:15px;line-height:1.55;color:rgba(28,28,28,.82)}.opp .opp-meta{font-size:13px;font-weight:700;color:rgba(28,28,28,.72)}
