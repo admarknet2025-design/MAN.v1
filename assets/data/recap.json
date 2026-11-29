@@ -1,5 +1,5 @@
 {
-  "_readme": "DMC 2026 recap video. youtubeId is the 11-character id from the YouTube link (the part after youtu.be/ or v=). The recap section on /dmc-2026 shows the player and every 'Watch the recap' button opens the video. Leave it empty to bring back the 'coming soon' placeholder.",
-  "youtubeId": "izgPVTRLWw4",
+  "_readme": "DMC 2026 recap video. When the video is on YouTube, put its 11-character video id in youtubeId (the part after v= in the watch link, for example dQw4w9WgXcQ). The recap section on /dmc-2026 then shows the player, and every 'Watch the recap' button opens the video. Leave it empty to keep the 'coming soon' placeholder. TODO(michael): upload the recap to YouTube and paste the id here.",
+  "youtubeId": "",
   "title": "DMC 2026 recap"
 }
