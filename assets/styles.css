@@ -1083,3 +1083,11 @@ a.nav-brand{text-decoration:none}
 /* "Speaker profile" link on DMC 2025 speaker cards: same look as the DMC 2026 cards (.spc .sp-page) */
 .spk25-card .sp-page{display:inline-block;margin-top:12px;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cr);text-decoration:none;border-bottom:1px solid var(--go);padding-bottom:2px}
 .spk25-card .sp-page:hover,.spk25-card .sp-page:focus-visible{color:var(--go)}
+
+/* Home page partners: two headline cards and one compact strip of every other partner */
+.p-grid.p-grid-2{grid-template-columns:repeat(2,1fr);margin-bottom:2px}
+.hp-intro{margin:12px 0 0;font-size:16px;color:rgba(28,28,28,.78)}
+.hp-strip{margin:0 0 40px;padding:0;list-style:none}
+.hp-strip .p25-tile{flex-basis:calc((100% - 10px)/6);padding:14px 16px;aspect-ratio:5/3;border:1px solid rgba(28,28,28,.08)}
+@media(max-width:900px){.hp-strip .p25-tile{flex-basis:calc((100% - 4px)/3)}}
+@media(max-width:700px){.p-grid.p-grid-2{grid-template-columns:1fr}.hp-strip .p25-tile{padding:10px 12px}}
