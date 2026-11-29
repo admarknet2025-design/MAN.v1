@@ -1096,3 +1096,8 @@ a.nav-brand{text-decoration:none}
 .vid-ph strong{font-size:clamp(18px,2.4vw,26px)}.vid-ph span{font-size:15px;color:rgba(244,239,230,.72)}
 .vid-ph[hidden],.vid-hero[hidden]{display:none!important}
 @media(max-width:768px){.vid-caption{padding:16px 24px}}
+/* DMC 2026 recap: a smaller player than the DMC 2025 recap, centred in the dark band */
+#recap.vid-sec{padding:48px 24px}
+#recap .vid-outer{max-width:760px}
+@media(max-width:768px){#recap.vid-sec{padding:28px 16px}}
+#recap .vid-caption{padding:14px 20px}
