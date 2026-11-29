@@ -15,6 +15,7 @@
 'use strict';
 
 const live = require('./_live');
+const { liveGate } = require('./_live-gate');
 const { origin } = require('./_auth');
 
 const { K, run, LIMITS } = live;
@@ -44,6 +45,7 @@ function cleanContact(raw) {
 }
 
 module.exports = async function handler(req, res) {
+  if (!liveGate(req, res)) return; /* off unless LIVE_PUBLIC=1 */
   res.setHeader('Cache-Control', 'no-store');
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return fail(res, 'post only', 405); }
