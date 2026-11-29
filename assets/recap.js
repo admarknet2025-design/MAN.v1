@@ -11,10 +11,10 @@ fetch('/assets/data/recap.json', {cache: 'no-cache'}).then(function(r){ return r
   Array.prototype.forEach.call(links, function(a){ a.href = 'https://www.youtube.com/watch?v=' + id; a.target = '_blank'; a.rel = 'noopener noreferrer'; });
   if(embed){
     var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0&modestbranding=1&color=white';
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id;
     f.title = (d.title || 'DMC 2026 recap');
-    f.allowFullscreen = true;
-    f.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+    f.loading = 'lazy'; f.allowFullscreen = true;
+    f.setAttribute('allow', 'accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share');
     f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
     embed.textContent = ''; embed.appendChild(f); embed.hidden = false;
     var ph = document.getElementById('recap-ph'); if(ph) ph.hidden = true;
