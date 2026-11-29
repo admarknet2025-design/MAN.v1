@@ -1,0 +1,176 @@
+{
+ "_readme": "DMC 2026 gallery. The first entry is the large feature photo, the rest fill a 3-column grid (keep their number a multiple of 3). Each entry needs <slug>-full.webp (1600 px wide) and <slug>-thumb.webp (900 px wide) in this folder. No photographer credits are shown. Leave out posed photo-wall portraits. Run: python3 tools/build-gallery-2026.py",
+ "photos": [
+  {
+   "slug": "group",
+   "caption": "The DMC 2026 community",
+   "alt": "Group photo of DMC 2026 attendees, speakers and the team in the main hall at the British Council",
+   "fullW": 1600,
+   "fullH": 998,
+   "thumbW": 900,
+   "thumbH": 562
+  },
+  {
+   "slug": "panel",
+   "caption": "Panel discussion",
+   "alt": "Panelists on stage during a panel discussion, one speaking into a microphone",
+   "fullW": 1600,
+   "fullH": 1266,
+   "thumbW": 900,
+   "thumbH": 712
+  },
+  {
+   "slug": "hall-wide",
+   "caption": "The hall during a panel",
+   "alt": "Wide view of the main hall during a panel, with the audience facing the stage",
+   "fullW": 1600,
+   "fullH": 1090,
+   "thumbW": 900,
+   "thumbH": 613
+  },
+  {
+   "slug": "lectern",
+   "caption": "At the lectern",
+   "alt": "A speaker at the lectern addressing the audience in front of the DMC 2026 stage",
+   "fullW": 1600,
+   "fullH": 1067,
+   "thumbW": 900,
+   "thumbH": 600
+  },
+  {
+   "slug": "question",
+   "caption": "A question from the audience",
+   "alt": "An audience member asking a question into a microphone",
+   "fullW": 1600,
+   "fullH": 1300,
+   "thumbW": 900,
+   "thumbH": 731
+  },
+  {
+   "slug": "breakout",
+   "caption": "Breakout session",
+   "alt": "Attendees seated in a circle during a breakout session",
+   "fullW": 1600,
+   "fullH": 1205,
+   "thumbW": 900,
+   "thumbH": 678
+  },
+  {
+   "slug": "breakout-two",
+   "caption": "Breakout session",
+   "alt": "A speaker addressing a seated breakout session, with attendees taking notes",
+   "fullW": 1600,
+   "fullH": 1205,
+   "thumbW": 900,
+   "thumbH": 678
+  },
+  {
+   "slug": "exhibition",
+   "caption": "At the exhibition stands",
+   "alt": "Attendees posing in front of the exhibition stands",
+   "fullW": 1600,
+   "fullH": 1205,
+   "thumbW": 900,
+   "thumbH": 678
+  },
+  {
+   "slug": "registration",
+   "caption": "Registration and tag pick-up",
+   "alt": "Attendees collecting their name tags at the registration desk",
+   "fullW": 1600,
+   "fullH": 1205,
+   "thumbW": 900,
+   "thumbH": 678
+  },
+  {
+   "slug": "hall",
+   "caption": "The main hall",
+   "alt": "A speaker at the lectern with the audience in the main hall and the DMC 2026 stage backdrop",
+   "fullW": 1600,
+   "fullH": 1089,
+   "thumbW": 900,
+   "thumbH": 613
+  },
+  {
+   "slug": "panel-four",
+   "caption": "Panelists on stage",
+   "alt": "Four people seated on stage during a panel discussion in front of the DMC 2026 backdrop",
+   "fullW": 1600,
+   "fullH": 1115,
+   "thumbW": 900,
+   "thumbH": 627
+  },
+  {
+   "slug": "attendees",
+   "caption": "Attendees together",
+   "alt": "A group of attendees posing together",
+   "fullW": 1600,
+   "fullH": 1143,
+   "thumbW": 900,
+   "thumbH": 643
+  },
+  {
+   "slug": "audience-chat",
+   "caption": "In the audience",
+   "alt": "Attendees talking quietly to each other in the audience",
+   "fullW": 1600,
+   "fullH": 1205,
+   "thumbW": 900,
+   "thumbH": 678
+  },
+  {
+   "slug": "speaker",
+   "caption": "A speaker addressing the room",
+   "alt": "A speaker with a microphone addressing the room",
+   "fullW": 1600,
+   "fullH": 1205,
+   "thumbW": 900,
+   "thumbH": 678
+  },
+  {
+   "slug": "panel-smiling",
+   "caption": "The panel on stage",
+   "alt": "Four panelists on stage smiling at one another",
+   "fullW": 1600,
+   "fullH": 1205,
+   "thumbW": 900,
+   "thumbH": 678
+  },
+  {
+   "slug": "networking",
+   "caption": "Networking between sessions",
+   "alt": "Attendees chatting during a break",
+   "fullW": 1600,
+   "fullH": 1180,
+   "thumbW": 900,
+   "thumbH": 664
+  },
+  {
+   "slug": "crew-chat",
+   "caption": "Between sessions",
+   "alt": "Three people chatting between sessions",
+   "fullW": 1600,
+   "fullH": 1205,
+   "thumbW": 900,
+   "thumbH": 678
+  },
+  {
+   "slug": "outdoors",
+   "caption": "Conversations outdoors",
+   "alt": "Two attendees talking outdoors during a break",
+   "fullW": 1600,
+   "fullH": 1205,
+   "thumbW": 900,
+   "thumbH": 678
+  },
+  {
+   "slug": "breakout-speaker",
+   "caption": "Breakout session",
+   "alt": "A speaker standing and addressing a breakout session",
+   "fullW": 1600,
+   "fullH": 1205,
+   "thumbW": 900,
+   "thumbH": 678
+  }
+ ]
+}
