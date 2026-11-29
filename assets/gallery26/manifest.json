@@ -20,6 +20,15 @@
    "thumbH": 712
   },
   {
+   "slug": "panel-team",
+   "caption": "Build Your Team panel",
+   "alt": "Three panelists and a moderator seated on stage in front of the DMC 2026 backdrop, with the audience in the foreground",
+   "fullW": 1600,
+   "fullH": 1067,
+   "thumbW": 900,
+   "thumbH": 600
+  },
+  {
    "slug": "hall-wide",
    "caption": "The hall during a panel",
    "alt": "Wide view of the main hall during a panel, with the audience facing the stage",
@@ -27,6 +36,15 @@
    "fullH": 1090,
    "thumbW": 900,
    "thumbH": 613
+  },
+  {
+   "slug": "stage-wide",
+   "caption": "On the main stage",
+   "alt": "A speaker at the lectern on the main stage in front of the Digital Marketers’ Conference 2026 backdrop",
+   "fullW": 1600,
+   "fullH": 1067,
+   "thumbW": 900,
+   "thumbH": 600
   },
   {
    "slug": "lectern",
@@ -56,6 +74,15 @@
    "thumbH": 678
   },
   {
+   "slug": "group-outside",
+   "caption": "A group outside the hall",
+   "alt": "A group of attendees posing together outdoors at the British Council",
+   "fullW": 1600,
+   "fullH": 1067,
+   "thumbW": 900,
+   "thumbH": 600
+  },
+  {
    "slug": "breakout-two",
    "caption": "Breakout session",
    "alt": "A speaker addressing a seated breakout session, with attendees taking notes",
@@ -74,6 +101,15 @@
    "thumbH": 678
   },
   {
+   "slug": "reg-wide",
+   "caption": "Arriving at registration",
+   "alt": "Attendees and volunteers at the registration desk with name tags laid out on the table",
+   "fullW": 1600,
+   "fullH": 1067,
+   "thumbW": 900,
+   "thumbH": 600
+  },
+  {
    "slug": "registration",
    "caption": "Registration and tag pick-up",
    "alt": "Attendees collecting their name tags at the registration desk",
@@ -81,6 +117,15 @@
    "fullH": 1205,
    "thumbW": 900,
    "thumbH": 678
+  },
+  {
+   "slug": "reg-tags",
+   "caption": "Collecting name tags",
+   "alt": "Attendees waiting at the registration table while a volunteer checks a laptop",
+   "fullW": 1600,
+   "fullH": 1067,
+   "thumbW": 900,
+   "thumbH": 600
   },
   {
    "slug": "hall",
@@ -110,6 +155,15 @@
    "thumbH": 643
   },
   {
+   "slug": "audience-listen",
+   "caption": "The audience listening",
+   "alt": "Attendees seated in the hall listening to a session",
+   "fullW": 1600,
+   "fullH": 1067,
+   "thumbW": 900,
+   "thumbH": 600
+  },
+  {
    "slug": "audience-chat",
    "caption": "In the audience",
    "alt": "Attendees talking quietly to each other in the audience",
@@ -128,6 +182,15 @@
    "thumbH": 678
   },
   {
+   "slug": "lectern-laptop",
+   "caption": "Presenting from the lectern",
+   "alt": "A speaker presenting at the lectern with a tablet in front of the DMC 2026 backdrop",
+   "fullW": 1600,
+   "fullH": 1067,
+   "thumbW": 900,
+   "thumbH": 600
+  },
+  {
    "slug": "panel-smiling",
    "caption": "The panel on stage",
    "alt": "Four panelists on stage smiling at one another",
@@ -135,6 +198,15 @@
    "fullH": 1205,
    "thumbW": 900,
    "thumbH": 678
+  },
+  {
+   "slug": "group-stand",
+   "caption": "More attendees outside",
+   "alt": "A group of attendees posing together in front of an exhibition stand",
+   "fullW": 1600,
+   "fullH": 1067,
+   "thumbW": 900,
+   "thumbH": 600
   },
   {
    "slug": "networking",
@@ -153,6 +225,15 @@
    "fullH": 1205,
    "thumbW": 900,
    "thumbH": 678
+  },
+  {
+   "slug": "audience-hall",
+   "caption": "Attendees in the hall",
+   "alt": "Attendees seated in rows in the hall during a session",
+   "fullW": 1600,
+   "fullH": 1067,
+   "thumbW": 900,
+   "thumbH": 600
   },
   {
    "slug": "outdoors",
