@@ -1094,6 +1094,7 @@ a.nav-brand{text-decoration:none}
 /* Example flyers on the DMC 2026 archive */
 .fl-note{font-size:15px;line-height:1.6;color:rgba(28,28,28,.78);max-width:640px;margin:0 0 24px}
 .fl-samples{display:flex;gap:24px;flex-wrap:wrap}
-.fl-s{margin:0;flex:0 1 320px}
+.fl-s{margin:0;flex:0 1 calc((100% - 48px)/3)}
+@media(max-width:700px){.fl-s{flex-basis:calc((100% - 24px)/2)}}
 .fl-s img{display:block;width:100%;height:auto;border:1px solid rgba(28,28,28,.15)}
 .fl-s figcaption{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(28,28,28,.72);margin-top:8px}
