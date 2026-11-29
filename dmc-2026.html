@@ -64,7 +64,7 @@
 <meta name="twitter:description" content="DMC 2026 — Built To Scale took place on Sat 21 Nov 2026 at the British Council Accra. The programme, speakers and partners, and what comes next.">
 <meta name="twitter:image" content="https://mangh.org/assets/og-dmc-2026.png?v=9e252553">
 <link rel="preload" href="/assets/fonts/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/styles.css?v=15dc3937">
+<link rel="stylesheet" href="/assets/styles.css?v=7e95e16d">
 <!-- flyer-tool.css not loaded: the flyer maker is switched off --><!-- <link rel="stylesheet" href="/assets/flyer/flyer-tool.css?v=8bbf4bb1"> -->
 <script type="application/ld+json">
 {
@@ -299,8 +299,7 @@
     </div>
     <p class="h26-ey sp-credit h26-credit hr"><span>Powered by</span><a href="https://mojo-pay.com" target="_blank" rel="noopener sponsored"><img src="/assets/partners26/mojopay-logo-blue.svg" alt="MojoPay" width="1145" height="193"></a></p>
     <div class="h26-cta hr" style="display:flex;gap:12px;flex-wrap:wrap">
-      <!-- TODO(michael): recap video URL; until then this goes to the recap placeholder below. -->
-      <a class="btn btn-f" href="/dmc-2026#recap" data-cta="archive_watch_recap">Watch the recap</a>
+      <a class="btn btn-f" href="/dmc-2026#recap" data-recap-link data-cta="archive_watch_recap">Watch the recap</a>
       <a href="/dmc-2026#programme" class="btn btn-cr">View Programme</a>
       <a href="/dmc-2026-survey" class="btn btn-cr">Share Your Feedback</a>
       <a href="/dmc-2027" class="btn btn-cr" data-cta="archive_dmc2027">DMC 2027: register interest</a>
@@ -473,7 +472,6 @@
     <div class="p26-grid">
       <div class="p26c title sr"><div class="tier">Gold / Headline · Filled</div><div class="pn">MojoPay</div><div class="ps">Enhanced PSP · Bank of Ghana Licensed</div><p>Title sponsor of DMC 2026. A Build Your Team presentation, a partner spotlight, naming rights, and MojoLife as official ticketing platform.</p></div>
       <div class="p26c sr d1"><div class="tier">Silver · DMC 2026</div><div class="pn" style="color:var(--silver)">Generation Ghana &amp; FIDO</div><div class="ps">Silver Sponsors · DMC 2026</div><p>Generation Ghana and FIDO are Silver sponsors of DMC 2026.</p></div>
-      <!-- TODO(michael): Jobberman tier. Bronze here, in partners26/partners.json and llm.txt; Silver in the home page programme spotlight. Confirm. -->
       <div class="p26c sr d2"><div class="tier">Bronze · DMC 2026</div><div class="pn" style="color:var(--bronze)">Jobberman</div><div class="ps">Bronze Sponsor · DMC 2026</div><img class="p26-logo" src="/assets/partners26/jobberman.webp" alt="Jobberman" width="600" height="142" loading="lazy" decoding="async"></div>
     </div>
     <div class="sr" style="margin:0 0 36px"><a href="/partners" class="btn btn-dk" data-cta="archive_partners">DMC 2027 partnerships →</a></div>
@@ -507,8 +505,9 @@
   <div class="c">
     <span class="sl sr" style="color:var(--te)">Recap</span>
     <h2 class="sr" id="recap-h">Watch the DMC 2026 recap</h2>
-    <!-- TODO(michael): recap video URL (needs an asset). Replace the placeholder below with the embed or link when it exists. -->
-    <div class="arch-ph sr" role="note"><strong>The recap video is coming soon.</strong><span>We will add it here.</span></div>
+    <!-- TODO(michael): upload the recap to YouTube and put its id in assets/data/recap.json. -->
+    <div class="recap-embed sr" id="recap-embed" hidden></div>
+    <div class="arch-ph sr" id="recap-ph" role="note"><strong>The recap video is coming soon.</strong><span>We will add it here.</span></div>
   </div>
 </section>
 
@@ -574,10 +573,11 @@
   <div class="fb-bot"><p>© 2026 Marketers & Advertisers Network. DMC 2026 — Built To Scale.</p><div class="fb-lnks"><a href="/privacy">Privacy and Terms</a><a href="/#connect">Connect</a></div></div>
 </footer>
 </div>
-<script src="/assets/site-config.js?v=0593fea1" defer></script>
+<script src="/assets/site-config.js?v=d10b2b98" defer></script>
 <script src="/assets/analytics.js?v=ccfa1123" defer></script>
+<script src="/assets/recap.js?v=7abaa747" defer></script>
 <script src="/assets/sponsor-thanks.js?v=4c187d69" defer></script>
 <script src="/assets/testimonials.js?v=9d1c073b" defer></script>
-<script src="/assets/app.js?v=aa2fb4e8" defer></script>
+<script src="/assets/app.js?v=d4c5c28e" defer></script>
 </body>
 </html>

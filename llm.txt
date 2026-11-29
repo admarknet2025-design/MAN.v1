@@ -42,7 +42,7 @@
 - [MAN Sessions](https://mangh.org/sessions): community firesides and conference sessions
 - [DMC 2027 partnerships](https://mangh.org/partners): DMC 2026 partnerships are closed; register interest in DMC 2027
 - [Privacy and Terms](https://mangh.org/privacy): how sponsorship form data and website analytics are used, and the terms that apply
-- [Press and media kit](https://mangh.org/press): fact sheet, boilerplate copy, speaker and sponsor lists, and photo downloads for journalists
+- [Press and media kits](https://mangh.org/press): a hub with one kit per edition (DMC 2025, 2026, 2027): facts, boilerplate copy, speaker and sponsor lists, and downloads for journalists
 - [DMC 2025 archive](https://mangh.org/dmc-2025): recap of the 2025 conference held at the Google AI Community Center, Accra on 28 November 2025, with speakers, partners and a photo gallery
 
 ## Contact

@@ -64,7 +64,7 @@
 <meta name="twitter:description" content="Marketers &amp; Advertisers Network (M·A·N) is Ghana&#x27;s peer-driven community for marketing and advertising professionals, home of DMC and MAN Sessions.">
 <meta name="twitter:image" content="https://mangh.org/assets/og-home-dmc-2026.png?v=9e252553">
 <link rel="preload" href="/assets/fonts/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/styles.css?v=15dc3937">
+<link rel="stylesheet" href="/assets/styles.css?v=7e95e16d">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -169,8 +169,8 @@
     <p class="hero-conf sp-credit hr"><span>Powered by</span><a href="https://mojo-pay.com" target="_blank" rel="noopener sponsored"><img src="/assets/partners26/mojopay-logo-blue.svg" alt="MojoPay" width="1145" height="193"></a></p>
     <div class="hero-ctas hr">
       <a href="/#join-man" class="btn btn-f" data-cta="hero_join_man">Join MAN (free)</a>
-      <!-- TODO(michael): recap video URL. Until it exists this goes to the recap placeholder on the DMC 2026 archive page. -->
-      <a href="/dmc-2026#recap" class="btn btn-cr" data-cta="hero_watch_recap">Watch the recap</a>
+      <!-- The recap link goes to the YouTube video once assets/data/recap.json has an id (assets/recap.js). -->
+      <a href="/dmc-2026#recap" class="btn btn-cr" data-recap-link data-cta="hero_watch_recap">Watch the recap</a>
       <a href="/sessions" class="btn-txt" data-cta="hero_sessions">See upcoming Sessions ↗</a>
     </div>
     <p class="hero-note hr">Members get first access to free DMC 2027 tickets.</p>
@@ -351,7 +351,6 @@
       <div class="pc title sr"><div class="pt">Gold / Headline · DMC 2026</div><div class="pn"><img class="pn-logo" src="/assets/partners26/mojopay-blue.webp" alt="MojoPay" width="600" height="101" loading="lazy" decoding="async"></div><div class="ps">Enhanced PSP · Bank of Ghana Licensed</div><p>Title sponsor of DMC 2026 — Built To Scale. Exclusive event payments partner.</p><div class="pceo"><div class="cl">CEO</div><div class="cn">Saqib Nazir</div></div></div>
       <div class="pc sr d1"><div class="pt">Silver Sponsors · DMC 2026</div><div class="pn pn-duo"><img class="pn-logo md" src="/assets/partners26/fido.webp" alt="FIDO" width="518" height="162" loading="lazy" decoding="async"><img class="pn-logo md" src="/assets/partners26/generation-ghana.webp" alt="Generation Ghana" width="400" height="162" loading="lazy" decoding="async"></div><p>FIDO and Generation Ghana are Silver sponsors of DMC 2026.</p></div>
       <div class="pc sr d2"><div class="pt">Title Sponsor · DMC 2025</div><div class="pn" style="margin-bottom:6px"><span style="font-size:20px;font-weight:900;letter-spacing:.01em"><span style="color:#4285F4">G</span><span style="color:#EA4335">o</span><span style="color:#FBBC05">o</span><span style="color:#4285F4">g</span><span style="color:#34A853">l</span><span style="color:#EA4335">e</span></span></div><div class="ps">Google AI Community Center, Accra</div><p>Provided the venue for DMC 2025 and platform support for the AI in Marketing panel.</p></div>
-      <!-- TODO(michael): Jobberman is Bronze here and in dmc-2026.html, partners26/partners.json and llm.txt, but Silver in the programme spotlight below. Confirm the tier. -->
       <div class="pc sr d2"><div class="pt">Bronze Sponsor · DMC 2026</div><div class="pn"><img class="pn-logo md" src="/assets/partners26/jobberman.webp" alt="Jobberman" width="600" height="142" loading="lazy" decoding="async"></div></div>
     </div>
     <div class="pp-head sr"><span class="sl" style="color:var(--te)">On The Day</span><h3>DMC 2026 Programme Partners</h3><p>Partner spotlights and presentations on the programme. Order subject to change.</p></div>
@@ -360,7 +359,7 @@
       <div class="pc sr d1"><div class="pt">12:20 · Partner Spotlight</div><div class="pn"><img class="pn-logo tall" src="/assets/partners26/generation-ghana.webp" alt="Generation Ghana" width="400" height="162" loading="lazy" decoding="async"></div><div class="ps">Silver Sponsor · DMC 2026</div></div>
       <div class="pc sr d2"><div class="pt">13:00 · Partner Spotlight</div><div class="pn"><img class="pn-logo md" src="/assets/partners26/fido.webp" alt="FIDO" width="518" height="162" loading="lazy" decoding="async"></div><div class="ps">Silver Sponsor · DMC 2026</div></div>
       <div class="pc sr"><div class="pt">13:10 · Partner Spotlight</div><div class="pn"><img class="pn-logo" src="/assets/partners26/mnotify.webp" alt="mNotify" width="520" height="139" loading="lazy" decoding="async"></div><div class="ps">DMC 2026 Programme Partner</div></div>
-      <div class="pc sr d1"><div class="pt">13:15 · Partner Spotlight</div><div class="pn"><img class="pn-logo md" src="/assets/partners26/jobberman.webp" alt="Jobberman" width="600" height="142" loading="lazy" decoding="async"></div><div class="ps">Silver Sponsor · DMC 2026</div></div>
+      <div class="pc sr d1"><div class="pt">13:15 · Partner Spotlight</div><div class="pn"><img class="pn-logo md" src="/assets/partners26/jobberman.webp" alt="Jobberman" width="600" height="142" loading="lazy" decoding="async"></div><div class="ps">Bronze Sponsor · DMC 2026</div></div>
       <div class="pc sr d2"><div class="pt">14:25 · Partner Spotlight</div><div class="pn"><img class="pn-logo md" src="/assets/partners26/tech-labari.webp" alt="Tech Labari" width="386" height="90" loading="lazy" decoding="async"></div><div class="ps">Media Partner · DMC 2026</div></div>
       <div class="pc sr"><div class="pt">14:30 · Partner Spotlight</div><div class="pn"><img class="pn-logo tall" src="/assets/partners26/kasad3.webp" alt="Kasad3" width="800" height="649" loading="lazy" decoding="async"></div><div class="ps">Media Partner · DMC 2026</div></div>
       <div class="pc sr d1"><div class="pt">14:35 · Partner Spotlight</div><div class="pn"><img class="pn-logo sm" src="/assets/partners26/mista-koin.webp" alt="Koin Photography" width="486" height="56" loading="lazy" decoding="async"></div><div class="ps">Event Photography Partner</div></div>
@@ -466,10 +465,11 @@
   <div class="fb-bot"><p>© 2026 Marketers & Advertisers Network. All rights reserved.</p><div class="fb-lnks"><a href="/privacy">Privacy and Terms</a><a href="/#connect">Connect</a></div></div>
 </footer>
 </div>
-<script src="/assets/site-config.js?v=0593fea1" defer></script>
+<script src="/assets/site-config.js?v=d10b2b98" defer></script>
 <script src="/assets/analytics.js?v=ccfa1123" defer></script>
 <script src="/assets/ticket-checkout.js?v=b47e36ee" defer></script>
-<script src="/assets/app.js?v=aa2fb4e8" defer></script>
+<script src="/assets/app.js?v=d4c5c28e" defer></script>
+<script src="/assets/recap.js?v=7abaa747" defer></script>
 <script src="/assets/next-session.js?v=e12daacd" defer></script>
 <script src="/assets/testimonials.js?v=9d1c073b" defer></script>
 <script src="/assets/form-guard.js?v=902cffca" defer></script>
