@@ -1,0 +1,13 @@
+{
+  "_readme": "Sponsor thank-you lines for the /dmc-2026 archive. A line renders only when approved is true. Text only: no logos are drawn from this file, so it adds no new logo placements. MojoPay: Michael Newlove gave permission on 29 Nov 2026 to mention MojoPay on the site, expecting MojoPay's green light; MojoPay's own written approval is NOT yet on file. TODO(mojopay): get MojoPay's written approval of this wording, or set approved to false to switch it off. Existing MojoPay logo placements may stay until their expiry (about 21 Dec 2026) and no new ones are added. The other lines repeat facts already published in assets/partners26/partners.json. TODO(michael): confirm the Jobberman tier (Bronze here and on /dmc-2026, Silver in the home page programme spotlight).",
+  "entries": [
+    { "id": "mojopay", "name": "MojoPay", "line": "Title sponsor of DMC 2026 and the official ticketing and payments partner.", "approved": true, "needsMojoPayApproval": true },
+    { "id": "generation-ghana", "name": "Generation Ghana", "line": "Silver sponsor of DMC 2026.", "approved": true },
+    { "id": "fido", "name": "FIDO", "line": "Silver sponsor of DMC 2026.", "approved": true },
+    { "id": "jobberman", "name": "Jobberman", "line": "Sponsor of DMC 2026 (tier to be confirmed).", "approved": true },
+    { "id": "mnotify", "name": "mNotify", "line": "Programme partner of DMC 2026.", "approved": true },
+    { "id": "tech-labari", "name": "Tech Labari", "line": "Media partner of DMC 2026.", "approved": true },
+    { "id": "kasad3", "name": "Kasad3", "line": "Media partner of DMC 2026.", "approved": true },
+    { "id": "koin-photography", "name": "Koin Photography", "line": "Event photography partner of DMC 2026.", "approved": true }
+  ]
+}
