@@ -1080,3 +1080,6 @@ a.nav-brand{text-decoration:none}
 .pf-b{font-family:var(--f);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:rgba(244,239,230,.82);border:1px solid rgba(244,239,230,.35);padding:9px 16px;cursor:pointer}
 .pf-b.on{background:var(--go);color:var(--ob);border-color:var(--go)}
 .p26-logos .p25-tile[data-years]{padding-bottom:38px}
+/* "Speaker profile" link on DMC 2025 speaker cards: same look as the DMC 2026 cards (.spc .sp-page) */
+.spk25-card .sp-page{display:inline-block;margin-top:12px;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cr);text-decoration:none;border-bottom:1px solid var(--go);padding-bottom:2px}
+.spk25-card .sp-page:hover,.spk25-card .sp-page:focus-visible{color:var(--go)}

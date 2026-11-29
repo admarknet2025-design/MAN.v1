@@ -128,7 +128,7 @@ s = re.sub(r'<a class="sp-page"[^>]*>[^<]*</a>', '', src)
 for p in D:
     m = re.search(r'(<div class="spk25-card[^\n]*alt="%s"[^\n]*?class="spb">.*?</div>)(</div></div>)' % re.escape(p['name']), s)
     assert m, p['name']
-    s = s[:m.end(1)] + '<a class="sp-page" href="/dmc-2025/speakers/%s">Profile →</a>' % p['slug'] + s[m.end(1):]
+    s = s[:m.end(1)] + '<a class="sp-page" href="/dmc-2025/speakers/%s">Speaker profile →</a>' % p['slug'] + s[m.end(1):]
 open(os.path.join(ROOT, 'dmc-2025.html'), 'w', encoding='utf-8').write(s)
 
 # sitemap
