@@ -1,0 +1,4 @@
+{
+  "_readme": "Weekly opportunities for marketers. NOTHING renders unless an item has approved: true. Add items by hand, from sources M·A·N has permission to use. No scraping, and no employer or job-board logo or partnership claim without written permission. Fields: title, org, type (job, internship, event, call-for-speakers, other), location, deadline (text), url (https only), note, approved (true/false). TODO(michael): decide who posts opportunities each week and where they come from.",
+  "items": []
+}

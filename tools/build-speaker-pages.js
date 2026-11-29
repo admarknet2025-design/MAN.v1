@@ -6,7 +6,8 @@
  *
  * Who gets a page: people in lib/studio/data.json with a `page` (speakers and panelists; build-studio-data.js decides).
  * What it reads: the speaker cards on dmc-2026.html (name, role line, bios, photo) and data.json (session, time, level),
- * so nothing about a speaker is typed twice. It copies the nav, sticky ticket bar and footer from dmc-2026.html.
+ * so nothing about a speaker is typed twice. It copies the nav and footer from dmc-2026.html. DMC 2026 is over, so the pages carry no ticket link:
+ * the main button is "Join MAN (free)". Set KEEP_OG=1 to reuse the existing link previews instead of redrawing them.
  *
  * What it writes:
  *   speakers/<slug>.html               the page (served at /speakers/<slug> because vercel.json has cleanUrls)
@@ -20,7 +21,6 @@ const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const ROOT = path.resolve(__dirname, '..');
 const DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'lib/studio/data.json'), 'utf8'));
 const SITE = 'https://mangh.org';
-const TICKETS = 'https://tickets.mojo-pay.com/events/digital-marketers-conference-2026';
 const OUT = path.join(ROOT, 'speakers');
 const OG = path.join(ROOT, 'assets/speakers/og');
 
@@ -74,8 +74,8 @@ function page(s, others, ogFile, ogVer) {
   const lvl = LEVEL[s.movement] || (s.row.badge === 'Keynote' ? 'keynote' : ''); /* the keynote sits outside the levels: Akan Gold */
   const titleTxt = s.name + ' · ' + s.kind + ' · DMC 2026';
   const who = [s.title, s.company].filter(Boolean).join(', ');
-  const desc = s.name + (who ? ' (' + who + ')' : '') + ' speaks at DMC 2026 — Built To Scale: ' + sl.title + ', ' + sl.time +
-    ', Sat 21 Nov 2026, British Council Accra. Tickets GH₵ 150, exclusively on MojoLife.';
+  const desc = s.name + (who ? ' (' + who + ')' : '') + ' spoke at DMC 2026 — Built To Scale: ' + sl.title + ', ' + sl.time +
+    ', Sat 21 Nov 2026, British Council Accra.';
   const ogImg = SITE + '/assets/speakers/og/' + ogFile + '?v=' + ogVer;
   const ld = {
     '@context': 'https://schema.org', '@type': 'Person', '@id': s.url + '#person', name: s.name, url: s.url,
@@ -97,7 +97,7 @@ ${icons}<meta property="og:type" content="profile">
 <meta property="og:site_name" content="Marketers &amp; Advertisers Network">
 <meta property="og:locale" content="en_GH">
 <meta property="og:title" content="${esc(s.name + ' · ' + s.kind + ' at DMC 2026 — Built To Scale')}">
-<meta property="og:description" content="${esc(sl.title + ' · ' + sl.time + ' · Sat 21 Nov 2026, British Council Accra. Tickets GH₵ 150, exclusively on MojoLife.')}">
+<meta property="og:description" content="${esc(sl.title + ' · ' + sl.time + ' · Sat 21 Nov 2026, British Council Accra.')}">
 <meta property="og:url" content="${s.url}">
 <meta property="og:image" content="${ogImg}">
 <meta property="og:image:width" content="1200">
@@ -135,8 +135,9 @@ ${chrome}
         </div>
         <div class="spk-bio" itemprop="description">${bio}</div>
         <div class="spk-cta">
-          <a class="btn btn-f" href="${TICKETS}" target="_blank" rel="noopener noreferrer">Get Tickets — GH₵ 150 →</a>
+          <a class="btn btn-f" href="/#join-man" data-cta="speaker_join_man">Join MAN (free) →</a>
           <a class="btn btn-cr" href="/dmc-2026#programme">Full Programme</a>
+          <a class="btn btn-cr" href="/dmc-2027" data-cta="speaker_dmc2027">DMC 2027: register interest</a>
           <button type="button" class="btn btn-cr spk-share" data-url="${s.url}" data-title="${esc(s.name + ' at DMC 2026 — Built To Scale')}">Share this page</button>
         </div>
         <p class="spk-copied" role="status" aria-live="polite"></p>
@@ -158,7 +159,6 @@ ${chrome}
 ${footer}
 </div>
 <script src="/assets/analytics.js" defer></script>
-<script src="/assets/ticket-checkout.js" defer></script>
 <script src="/assets/app.js" defer></script>
 <script src="/assets/speaker-page.js" defer></script>
 </body>
@@ -183,8 +183,9 @@ async function ogImage(s) {
   fs.mkdirSync(OG, { recursive: true });
   const keep = new Set();
   for (const s of speakers) {
-    const jpg = await ogImage(s);
-    fs.writeFileSync(path.join(OG, s.file + '.jpg'), jpg);
+    const ogPath = path.join(OG, s.file + '.jpg');
+    const jpg = process.env.KEEP_OG && fs.existsSync(ogPath) ? fs.readFileSync(ogPath) : await ogImage(s);
+    if (!(process.env.KEEP_OG && fs.existsSync(ogPath))) fs.writeFileSync(ogPath, jpg);
     const others = speakers.filter((o) => o !== s);
     fs.writeFileSync(path.join(OUT, s.file + '.html'), page(s, others, s.file + '.jpg', hash(jpg)));
     keep.add(s.file);

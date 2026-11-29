@@ -85,7 +85,37 @@ document.addEventListener('click', function(e){
   if(a) window.gtag('event', 'calendar_add', { method: a.getAttribute('data-cal') });
 });
 
+/* A tick in any element marked data-cta records a call-to-action click: <a data-cta="join_man_hero"> */
+document.addEventListener('click', function(e){
+  var a = e.target.closest && e.target.closest('[data-cta]');
+  if(a) window.gtag('event', 'cta_click', { cta: a.getAttribute('data-cta'), link_location: ticketPlace(a), page_path: location.pathname });
+});
+
+/* Form submissions. Every form posts through /api/form-submit, and only a response Google actually stored counts. */
+var FORM_EVENTS = {
+  '1FAIpQLSeqrp_YIh4-8Hjd5M6rkfoetbzMpURy_eq1PN4q_wkoKypWJQ': 'join_man_submit',
+  '1FAIpQLSeTARgNGhqSIpnaDbnM1nkFLywGVH9CImomrSNBrZfVC6irVg': 'partner_interest_submit',
+  '1FAIpQLSe4jbGTpQMYBdIOwCc1dQ-ZxfUG02sPNsdjK68KtUVhe8Mv5Q': 'breakout_choice_submit',
+  '1FAIpQLSc9W9k-Ok1aW-0fdTT3Pvnyxi8bzf25zyyIa2o0y9aKeHDbdQ': 'survey_submit',
+  '1FAIpQLSdwGwi4UH8toxKSgX9K8QiHpFXXtlose5o5URz2eLw8_bxtJQ': 'dmc2027_interest_submit'
+};
+if(window.fetch && !window.MAN_fetchTracked){
+  window.MAN_fetchTracked = true;
+  var nativeFetch = window.fetch;
+  window.fetch = function(url, opts){
+    var p = nativeFetch.apply(this, arguments);
+    try {
+      if(url === '/api/form-submit' && opts && typeof opts.body === 'string'){
+        var ev = FORM_EVENTS[JSON.parse(opts.body).form];
+        if(ev) p.then(function(r){ if(r && r.ok) window.gtag('event', ev, { page_path: location.pathname }); }, function(){});
+      }
+    } catch(e) {}
+    return p;
+  };
+}
+
 function init(){
+  if(/^\/partners\/?$/.test(location.pathname)) window.gtag('event', 'partners_view', { page_path: location.pathname });
   addSettingsLink();
   if(getChoice() === null) showBanner(); /* 'granted' was already applied by the tag in <head> */
 }

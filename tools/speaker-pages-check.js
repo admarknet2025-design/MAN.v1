@@ -27,7 +27,7 @@ for (const p of sp) {
   const og = (h.match(/<meta property="og:image" content="https:\/\/mangh\.org(\/assets\/speakers\/og\/[^"?]+)\?v=[0-9a-f]{8}">/) || [])[1];
   ok(!!og && fs.existsSync(path.join(ROOT, og)), p.name + ': og:image missing');
   if (og) { const b = fs.readFileSync(path.join(ROOT, og)); ok(b[0] === 0xff && b[1] === 0xd8 && b.length < 400 * 1024, p.name + ': preview is not a JPEG under 400 KB'); }
-  ok(/tickets\.mojo-pay\.com\/events\/digital-marketers-conference-2026/.test(h), p.name + ': no ticket link');
+  ok(h.indexOf('href="/#join-man"') >= 0 && !/tickets\.mojo-pay\.com/.test(h), p.name + ': needs the Join MAN button and no ticket link (the event is over)');
   ok(!/\/assets\/[^"?]+\.(css|js)"/.test(h), p.name + ': unstamped asset (run tools/stamp-assets.py)');
   for (const m of h.matchAll(/href="\/speakers\/([a-z0-9-]+)"/g)) ok(files.has(m[1]), p.name + ': links to missing /speakers/' + m[1]);
   for (const m of h.matchAll(/src="\/assets\/speakers\/([^"]+)"/g)) ok(fs.existsSync(path.join(ROOT, 'assets/speakers', m[1])), p.name + ': missing photo ' + m[1]);

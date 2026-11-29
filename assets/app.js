@@ -244,7 +244,7 @@ function formError(form, msg){
     }).catch(function(){
       btn.disabled = false;
       btn.textContent = label;
-      formError(form, 'We couldn’t send your application. Check your connection and try again, or email admarknet2025@gmail.com.');
+      formError(form, 'We couldn’t send your application. Check your connection and try again, or message us on Instagram (@admarknet).');
     });
   });
 })();

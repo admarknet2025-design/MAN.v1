@@ -1,0 +1,13 @@
+{
+  "_readme": "MAN Sessions data for the home page and /sessions. 'next' is the next Session. Leave it null until a Session is confirmed; the site then shows 'Next Session to be announced'. When it is confirmed set approved to true and fill in every field. TODO(michael): date, format, speaker and registration link for the next Session.",
+  "next": null,
+  "nextTemplate": {
+    "approved": false,
+    "quarter": "",
+    "title": "",
+    "speaker": "",
+    "date": "",
+    "format": "",
+    "registerUrl": ""
+  }
+}

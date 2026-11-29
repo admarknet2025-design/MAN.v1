@@ -8,8 +8,7 @@
 - Themes: Build Yourself, Build Your Team, Build Your Work
 - Format: keynote, panel discussions, partner presentations and spotlights, a pitching masterclass and breakout sessions
 - Venue capacity: about 200 seated in the main auditorium
-- Tickets: sold through MojoPay (the official ticketing platform) at https://tickets.mojo-pay.com/events/digital-marketers-conference-2026. Price GH₵150; check that page for current pricing.
-- Attendees can make a shareable personal flyer for the event at https://mangh.org/dmc-2026#flyer
+- Status: DMC 2026 took place on 21 November 2026. DMC 2027: dates and venue to be announced. Register interest at https://mangh.org/dmc-2027 (members get first access to free tickets).
 
 ### Confirmed speakers and hosts
 - Isaac Newton Acquah — Co-Founder, The Innovation Spark (presentation, Build Yourself)
@@ -43,11 +42,11 @@
 - [MAN Sessions](https://mangh.org/sessions): community firesides and conference sessions
 - [DMC 2027 partnerships](https://mangh.org/partners): DMC 2026 partnerships are closed; register interest in DMC 2027
 - [Privacy and Terms](https://mangh.org/privacy): how sponsorship form data and website analytics are used, and the terms that apply
-- [Press and media kit](https://mangh.org/press): fact sheet, boilerplate copy, speaker and sponsor lists, and photo downloads for journalists
+- [Press and media kits](https://mangh.org/press): a hub with one kit per edition (DMC 2025, 2026, 2027): facts, boilerplate copy, speaker and sponsor lists, and downloads for journalists
 - [DMC 2025 archive](https://mangh.org/dmc-2025): recap of the 2025 conference held at the Google AI Community Center, Accra on 28 November 2025, with speakers, partners and a photo gallery
 
 ## Contact
-- Email: admarknet2025@gmail.com
+- Contact: https://mangh.org/#connect (an official email address will be added here)
 - Instagram: https://instagram.com/admarknet
 - LinkedIn: https://www.linkedin.com/company/mangh
 - Facebook: https://www.facebook.com/admarknet

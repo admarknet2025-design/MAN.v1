@@ -3,8 +3,10 @@
 'use strict';
 
 const live = require('./_live');
+const { liveGate } = require('./_live-gate');
 
 module.exports = async function handler(req, res) {
+  if (!liveGate(req, res)) return; /* off unless LIVE_PUBLIC=1 */
   const view = (req.query && req.query.view) || 'state';
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
   if (!live.store.configured()) { res.setHeader('Cache-Control', 'no-store'); return res.status(503).json({ error: 'not configured' }); }

@@ -64,7 +64,7 @@
 <meta name="twitter:description" content="Marketers &amp; Advertisers Network (M·A·N) is Ghana&#x27;s peer-driven community for marketing and advertising professionals, home of DMC and MAN Sessions.">
 <meta name="twitter:image" content="https://mangh.org/assets/og-home-dmc-2026.png?v=9e252553">
 <link rel="preload" href="/assets/fonts/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/styles.css?v=9e4699bc">
+<link rel="stylesheet" href="/assets/styles.css?v=4bbf9769">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -78,9 +78,8 @@
  "url": "https://mangh.org/",
  "logo": "https://mangh.org/assets/favicon-512.png",
  "description": "Ghana's peer-driven community for marketing and advertising professionals.",
- "email": "admarknet2025@gmail.com",
  "areaServed": "GH",
- "contactPoint": {"@type": "ContactPoint", "contactType": "general and sponsorship enquiries", "email": "admarknet2025@gmail.com", "availableLanguage": "English"},
+ "contactPoint": {"@type": "ContactPoint", "contactType": "general and sponsorship enquiries", "url": "https://mangh.org/#connect", "availableLanguage": "English"},
  "sameAs": [
   "https://instagram.com/admarknet",
   "https://www.linkedin.com/company/mangh",
@@ -113,7 +112,8 @@
       <button type="button" onclick="toggleDrop('ni-ev')" aria-expanded="false" aria-haspopup="true">Events <svg aria-hidden="true" focusable="false" viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 1l4 4 4-4"/></svg></button>
       <div class="drop">
         <div class="drop-label">Conference</div>
-        <a href="/dmc-2026">DMC 2026 — Built To Scale</a>
+        <a href="/dmc-2027">DMC 2027 — Register interest</a>
+        <a href="/dmc-2026">DMC 2026 — Archive</a>
         <a href="/dmc-2025">DMC 2025 — Archive</a>
         <div class="drop-div"></div>
         <div class="drop-label">Community</div>
@@ -133,12 +133,14 @@
     <li class="nav-item"><a href="/#connect">Connect</a></li>
   </ul>
   <div style="display:flex;align-items:center;gap:10px">
-    <a class="btn btn-f" href="https://tickets.mojo-pay.com/events/digital-marketers-conference-2026" target="_blank" rel="noopener noreferrer">Register →</a>
+    <a class="btn btn-f" href="/#join-man" data-cta="header_join_man">Join MAN</a>
     <button type="button" class="hamburger" onclick="toggleMM('mm-home')" aria-label="Menu" aria-expanded="false" aria-controls="mm-home"><span></span><span></span><span></span></button>
   </div>
 </nav>
 <div class="mm" id="mm-home" role="navigation" aria-label="Mobile menu">
-  <a href="/dmc-2026" onclick="closeMM('mm-home')">DMC 2026</a>
+  <a href="/#join-man" onclick="closeMM('mm-home')" style="color:var(--te)">Join MAN (free)</a>
+  <a href="/dmc-2027" onclick="closeMM('mm-home')">DMC 2027</a>
+  <a href="/dmc-2026" onclick="closeMM('mm-home')">DMC 2026 archive</a>
   <a href="/sessions" onclick="closeMM('mm-home')">MAN Sessions</a>
   <a href="/dmc-2025" onclick="closeMM('mm-home')">DMC 2025</a>
   <a href="/#about" onclick="closeMM('mm-home')">About MAN</a>
@@ -159,32 +161,50 @@
   </div>
   <div class="hero-geo-fade"></div>
   <div class="hero-content">
-    <div class="hero-pill hr"><div class="dot"></div><span>DMC 2026 — Built To Scale · Now Open</span></div>
+    <div class="hero-pill hr"><div class="dot"></div><span>DMC 2026 — Built To Scale · 21 Nov 2026</span></div>
     <p class="hero-ey hr">Marketers & Advertisers Network · Ghana</p>
-    <h1 class="hero-h1 hr">Built To<br><span class="accent">Scale</span></h1>
-    <p class="hero-h2 hr">DMC 2026</p>
+    <h1 class="hero-h1 hero-h1-s hr">DMC 2026<br><span class="accent">happened.</span></h1>
+    <p class="hero-h2 hr">Thank you.</p>
     <p class="hero-conf hero-conf-sp hr">A M·A·N Event · British Council, Accra · Sat 21 Nov 2026</p>
     <p class="hero-conf sp-credit hr"><span>Powered by</span><a href="https://mojo-pay.com" target="_blank" rel="noopener sponsored"><img src="/assets/partners26/mojopay-logo-blue.svg" alt="MojoPay" width="1145" height="193"></a></p>
     <div class="hero-ctas hr">
-      <a href="/dmc-2026" class="btn btn-f">Explore DMC 2026 →</a>
-      <a href="/partners" class="btn btn-cr">Partner With Us</a>
-      <a href="/sessions" class="btn-txt">MAN Sessions ↗</a>
-      <a href="/#join-man" class="btn-txt" style="color:var(--te)">Join Community ↗</a>
+      <a href="/#join-man" class="btn btn-f" data-cta="hero_join_man">Join MAN (free)</a>
+      <!-- The recap link goes to the YouTube video once assets/data/recap.json has an id (assets/recap.js). -->
+      <a href="/dmc-2026#recap" class="btn btn-cr" data-recap-link data-cta="hero_watch_recap">Watch the recap</a>
+      <a href="/sessions" class="btn-txt" data-cta="hero_sessions">See upcoming Sessions ↗</a>
     </div>
+    <p class="hero-note hr">Members get first access to free DMC 2027 tickets.</p>
     <div class="hero-scroll hr"><span>Scroll to explore</span></div>
   </div>
 </section>
 
 <div class="stats-bar">
-  <div class="stats-bar-inner c">
-    <div class="si"><div class="n" data-count="2" data-suffix="nd">2nd</div><div class="d">Flagship — DMC 2026</div></div>
-    <div class="si"><div class="n">1</div><div class="d">Day. One room. DMC 2026</div></div>
-    <div class="si"><div class="n" data-count="3" data-suffix="">3</div><div class="d">MAN Sessions in 2026</div></div>
-    <div class="si"><div class="n" data-count="2" data-suffix="">2</div><div class="d">Title sponsors: Google, MojoPay</div></div>
+  <div class="stats-bar-inner c s3">
+    <div class="si"><div class="n">2</div><div class="d">Digital Marketers’ Conferences held: DMC 2025 and DMC 2026</div></div>
+    <div class="si"><div class="n">3</div><div class="d">MAN Sessions held in 2026 (Q1, Q2, Q3)</div></div>
+    <div class="si"><div class="n">21 Nov</div><div class="d">DMC 2026 at the British Council, Accra</div></div>
   </div>
 </div>
 
 <div class="kente"></div>
+
+<section class="next-sess" id="next-session" data-next-session>
+  <div class="next-sess-in">
+    <div>
+      <div class="ns-lbl">Next Session</div>
+      <div class="ns-title" data-ns-title>Next Session to be announced</div>
+      <div class="ns-meta" data-ns-meta>Join MAN to hear about it first.</div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <a href="/sessions" class="btn btn-cr" data-cta="next_session_sessions">All Sessions →</a>
+      <a href="#" class="btn btn-f" data-ns-link hidden data-cta="next_session_register">Register</a>
+    </div>
+  </div>
+</section>
+
+<section class="tm-sec" data-testimonials="home" hidden>
+  <div class="c"><h2>What members and attendees say</h2><div class="tm-list" data-testimonials-list></div></div>
+</section>
 
 <section class="about-strip" id="about">
   <div class="about-strip-inner c">
@@ -248,7 +268,7 @@
     <div class="dmc-feat sr">
       <div class="dfc-l">
         <div>
-          <div class="dfc-tag">Featured · Annual Flagship</div>
+          <div class="dfc-tag">Annual Flagship · Took place</div>
           <div class="dfc-title">DMC</div>
           <div class="dfc-year">2026</div>
           <div class="dfc-tagline">"Built To Scale" — Ghana's Digital Marketers’ Conference</div>
@@ -256,17 +276,24 @@
             <div class="mi"><div class="l">Date</div><div class="v">21 November 2026</div></div>
             <div class="mi"><div class="l">Venue</div><div class="v">British Council</div></div>
             <div class="mi"><div class="l">City</div><div class="v">Accra, Ghana</div></div>
-            <div class="mi"><div class="l">Tickets</div><div class="v">GH₵ 150</div></div>
+            <div class="mi"><div class="l">Status</div><div class="v">Took place</div></div>
           </div>
         </div>
         <div style="display:flex;gap:10px;flex-wrap:wrap">
-          <a href="/dmc-2026" class="btn btn-dk">Explore DMC 2026 →</a>
-          <a href="/partners" class="btn-txt" style="color:rgba(28,28,28,.72)">Partner With Us</a>
+          <a href="/dmc-2026" class="btn btn-dk">See the DMC 2026 archive →</a>
+          <a href="/partners" class="btn-txt" style="color:rgba(28,28,28,.72)">DMC 2027 partnerships</a>
         </div>
       </div>
       <div class="dfc-r"><img src="/assets/og-dmc-2026.png" alt="Digital Marketers’ Conference 2026 — Built To Scale. 21 November 2026, British Council Accra." width="1200" height="630" loading="lazy" decoding="async"></div>
     </div>
-    <div class="events-row sr">
+    <div class="dmc27-card sr" id="dmc-2027">
+      <div>
+        <h3>DMC 2027: be first to know</h3>
+        <p>Dates and venue to be announced. Register your interest and we will tell you first. Members get first access to free tickets.</p>
+      </div>
+      <a href="/dmc-2027" class="btn btn-dk" data-cta="dmc2027_interest_card">Register interest in DMC 2027 →</a>
+    </div>
+    <div class="events-row sr" style="margin-top:28px">
       <div class="man-sessions">
         <div class="ms-head">
           <span class="ms-lbl">Q1 · Q2 · Q3</span>
@@ -277,7 +304,7 @@
           <div class="sc done"><div class="sc-q">Q1 · Jan–Mar</div><span class="sc-badge done">Complete</span><div class="sc-topic">AI in Marketing — Dennis Agarko</div><div class="sc-fmt">Virtual</div></div>
           <div class="sc done"><div class="sc-q">Q2 · Apr–Jun</div><span class="sc-badge done">Complete</span><div class="sc-topic">How To Get Hired — Akosua Oppong-Mensah</div><div class="sc-fmt">Virtual</div></div>
           <div class="sc done"><div class="sc-q">Q3 · Jul–Sep</div><span class="sc-badge done">Complete</span><div class="sc-topic">AMA — Stephen Naasei Boadi</div><div class="sc-fmt">In-Person</div></div>
-          <div class="sc upcoming" style="border-top-color:var(--go)"><div class="sc-q">Q4 · No Session</div><span class="sc-badge" style="background:rgba(201,162,74,.1);color:#7a5d22;border:1px solid rgba(201,162,74,.25)">→ DMC 2026</span><div class="sc-topic">No Q4 Session — DMC 2026 is the flagship</div><div class="sc-fmt">Sat 21 Nov · British Council</div></div>
+          <div class="sc done" style="border-top-color:var(--go)"><div class="sc-q">Q4 · No Session</div><span class="sc-badge done">DMC 2026</span><div class="sc-topic">No Q4 Session: DMC 2026 was the flagship</div><div class="sc-fmt">Sat 21 Nov · British Council</div></div>
         </div>
         <div style="margin-top:16px"><a href="/sessions" class="btn btn-dk" style="font-size:10px;padding:9px 18px">View All Sessions →</a></div>
       </div>
@@ -332,7 +359,7 @@
       <div class="pc sr d1"><div class="pt">12:20 · Partner Spotlight</div><div class="pn"><img class="pn-logo tall" src="/assets/partners26/generation-ghana.webp" alt="Generation Ghana" width="400" height="162" loading="lazy" decoding="async"></div><div class="ps">Silver Sponsor · DMC 2026</div></div>
       <div class="pc sr d2"><div class="pt">13:00 · Partner Spotlight</div><div class="pn"><img class="pn-logo md" src="/assets/partners26/fido.webp" alt="FIDO" width="518" height="162" loading="lazy" decoding="async"></div><div class="ps">Silver Sponsor · DMC 2026</div></div>
       <div class="pc sr"><div class="pt">13:10 · Partner Spotlight</div><div class="pn"><img class="pn-logo" src="/assets/partners26/mnotify.webp" alt="mNotify" width="520" height="139" loading="lazy" decoding="async"></div><div class="ps">DMC 2026 Programme Partner</div></div>
-      <div class="pc sr d1"><div class="pt">13:15 · Partner Spotlight</div><div class="pn"><img class="pn-logo md" src="/assets/partners26/jobberman.webp" alt="Jobberman" width="600" height="142" loading="lazy" decoding="async"></div><div class="ps">Silver Sponsor · DMC 2026</div></div>
+      <div class="pc sr d1"><div class="pt">13:15 · Partner Spotlight</div><div class="pn"><img class="pn-logo md" src="/assets/partners26/jobberman.webp" alt="Jobberman" width="600" height="142" loading="lazy" decoding="async"></div><div class="ps">Bronze Sponsor · DMC 2026</div></div>
       <div class="pc sr d2"><div class="pt">14:25 · Partner Spotlight</div><div class="pn"><img class="pn-logo md" src="/assets/partners26/tech-labari.webp" alt="Tech Labari" width="386" height="90" loading="lazy" decoding="async"></div><div class="ps">Media Partner · DMC 2026</div></div>
       <div class="pc sr"><div class="pt">14:30 · Partner Spotlight</div><div class="pn"><img class="pn-logo tall" src="/assets/partners26/kasad3.webp" alt="Kasad3" width="800" height="649" loading="lazy" decoding="async"></div><div class="ps">Media Partner · DMC 2026</div></div>
       <div class="pc sr d1"><div class="pt">14:35 · Partner Spotlight</div><div class="pn"><img class="pn-logo sm" src="/assets/partners26/mista-koin.webp" alt="Koin Photography" width="486" height="56" loading="lazy" decoding="async"></div><div class="ps">Event Photography Partner</div></div>
@@ -347,18 +374,15 @@
 <div class="kente"></div>
 
 <section class="connect-sec" id="connect">
-  <div class="connect-head sr"><span class="sl-s">Connect With Us</span><h2>Find MAN.<br>Join the Room.</h2><p>Follow the community, reach the team, or enquire about DMC 2026.</p></div>
+  <div class="connect-head sr"><span class="sl-s">Connect With Us</span><h2>Find MAN.<br>Join the Room.</h2><p>Follow the community, reach the team, or ask about DMC 2027 partnerships.</p></div>
   <div class="cc-cards c">
-    <div class="cc sr"><div class="cc-icon">✉</div><h3>Get In Touch</h3><div class="cc-det"><div class="cc-line"><div class="lbl">Email</div><div class="val"><a href="mailto:admarknet2025@gmail.com">admarknet2025@gmail.com</a></div></div><div class="cc-div"></div><div class="cc-line"><div class="lbl">Sponsorship</div><div class="val"><a href="/partners">DMC 2027 partnerships →</a></div></div></div></div>
-    <div class="cc sr d1"><div class="cc-icon" style="background:var(--te)">↗</div><h3>Follow MAN</h3><div class="cc-det"><div class="cc-line"><div class="lbl">Instagram · MAN</div><div class="val"><a href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">@admarknet</a></div></div><div class="cc-line"><div class="lbl">Instagram · AdMark</div><div class="val"><a href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">@admarknet</a></div></div><div class="cc-line"><div class="lbl">Facebook</div><div class="val"><a href="https://www.facebook.com/admarknet" target="_blank" rel="noopener noreferrer">Marketers & Advertisers Network</a></div></div><div class="cc-line"><div class="lbl">TikTok</div><div class="val"><a href="https://vt.tiktok.com/ZSqNHyRJu/" target="_blank" rel="noopener noreferrer">@admarknet</a></div></div><div class="cc-line"><div class="lbl">LinkedIn</div><div class="val"><a href="https://www.linkedin.com/company/mangh" target="_blank" rel="noopener noreferrer">Marketers & Advertisers Network</a></div></div><div class="cc-div"></div><div class="cc-line"><div class="lbl">Socials</div><div class="val"><div class="soc-icons"><a class="soc-icon" href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">in</a><a class="soc-icon" href="https://www.facebook.com/admarknet" target="_blank" rel="noopener noreferrer">fb</a><a class="soc-icon" href="https://vt.tiktok.com/ZSqNHyRJu/" target="_blank" rel="noopener noreferrer" title="TikTok" style="font-size:11px"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V9a8.16 8.16 0 0 0 4.77 1.52V7.07a4.85 4.85 0 0 1-1-.38z"/></svg></a><a class="soc-icon" href="https://www.linkedin.com/company/mangh" target="_blank" rel="noopener noreferrer" title="LinkedIn" style="font-size:11px"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></div></div></div></div></div>
+    <div class="cc sr"><div class="cc-icon">✉</div><h3>Get In Touch</h3><div class="cc-det"><div class="cc-line"><div class="lbl">Contact</div><div class="val"><a data-contact-email href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">@admarknet on Instagram</a></div></div><div class="cc-div"></div><div class="cc-line"><div class="lbl">Sponsorship</div><div class="val"><a href="/partners">DMC 2027 partnerships →</a></div></div></div></div>
+    <div class="cc sr d1"><div class="cc-icon" style="background:var(--te)">↗</div><h3>Follow MAN</h3><div class="cc-det"><div class="cc-line"><div class="lbl">Instagram · MAN</div><div class="val"><a href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">@admarknet</a></div></div><div class="cc-line"><div class="lbl">Instagram · AdMark</div><div class="val"><a href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">@admarknet</a></div></div><div class="cc-line"><div class="lbl">Facebook</div><div class="val"><a href="https://www.facebook.com/admarknet" target="_blank" rel="noopener noreferrer">Marketers & Advertisers Network</a></div></div><div class="cc-line"><div class="lbl">TikTok</div><div class="val"><a href="https://vt.tiktok.com/ZSqNHyRJu/" target="_blank" rel="noopener noreferrer">@admarknet</a></div></div><div class="cc-line"><div class="lbl">LinkedIn</div><div class="val"><a href="https://www.linkedin.com/company/mangh" target="_blank" rel="noopener noreferrer">Marketers & Advertisers Network</a></div></div><div class="cc-div"></div><div class="cc-line"><div class="lbl">Socials</div><div class="val"><div class="soc-icons"><a class="soc-icon" href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a><a class="soc-icon" href="https://www.facebook.com/admarknet" target="_blank" rel="noopener noreferrer">fb</a><a class="soc-icon" href="https://vt.tiktok.com/ZSqNHyRJu/" target="_blank" rel="noopener noreferrer" title="TikTok" style="font-size:11px"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V9a8.16 8.16 0 0 0 4.77 1.52V7.07a4.85 4.85 0 0 1-1-.38z"/></svg></a><a class="soc-icon" href="https://www.linkedin.com/company/mangh" target="_blank" rel="noopener noreferrer" title="LinkedIn" style="font-size:11px"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></div></div></div></div></div>
   </div>
 </section>
 
 <!-- ── JOIN MAN COMMUNITY FORM ──────────────────────────── -->
-<!-- SETUP: Create a free account at formspree.io, create a form,
-     then replace YOUR_FORM_ID below with the actual form ID (looks like xpzgkqrb).
-     Formspree will email all submissions to admarknet2025@gmail.com and store them in their dashboard.
-     Free tier: 50 submissions/month, no credit card needed. -->
+<!-- Answers go to a Google Form through /api/form-submit (see assets/app.js). -->
 <section class="join-sec" id="join-man">
   <div class="join-inner">
     <span class="sl sr">Community</span>
@@ -408,7 +432,11 @@
           <label for="f-reason">What brings you to MAN? *</label>
           <textarea id="f-reason" name="reason" autocomplete="off" placeholder="2–3 sentences. Tell us about your work and what you're hoping to get from the community." required></textarea>
         </div>
-        <div class="hp" aria-hidden="true"><label for="f-fax">Leave this empty<input id="f-fax" name="fax" type="text" tabindex="-1" autocomplete="off"></label></div>
+                <div class="jconsent" data-consent>
+          <label for="f-consent"><input type="checkbox" id="f-consent" name="consent" required><span>I agree that M·A·N (Marketers &amp; Advertisers Network) may use the details I give here to review my application and to contact me about the community. Only the M·A·N team and the tools we use to run the site, such as Google Forms, can see them. I can withdraw my consent at any time. <a href="/privacy" target="_blank" rel="noopener">Read the privacy notice</a>.</span></label>
+          <p class="jconsent-err" role="alert" hidden>Please tick the box to agree before you send this.</p>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="f-fax">Do not fill in this field<input id="f-fax" name="fax" type="text" tabindex="-1" autocomplete="off"></label></div>
         <div class="jform-note">
           <span>Moderated community.</span> We review every application and respond within 3 business days. Not everyone gets in on the first application — that's by design.
         </div>
@@ -428,17 +456,22 @@
 </main>
 <footer>
   <div class="fi">
-    <div class="fb"><a href="/" class="fb-logo"><img src="/assets/man-logo.png" width="164" height="48" alt="Marketers &amp; Advertisers Network (M·A·N)"></a><p>Ghana's peer-driven community for marketing and advertising professionals. Home of the Digital Marketers’ Conference.</p><div class="soc-row"><a href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">in</a><a href="https://www.facebook.com/admarknet" target="_blank" rel="noopener noreferrer">fb</a><a href="https://vt.tiktok.com/ZSqNHyRJu/" target="_blank" rel="noopener noreferrer" title="TikTok"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V9a8.16 8.16 0 0 0 4.77 1.52V7.07a4.85 4.85 0 0 1-1-.38z"/></svg></a><a href="https://www.linkedin.com/company/mangh" target="_blank" rel="noopener noreferrer" title="LinkedIn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></div></div>
-    <div class="fc"><h3>DMC 2026</h3><ul><li><a href="/dmc-2026">Overview</a></li><li><a href="/dmc-2026#programme">Programme</a></li><li><a href="/dmc-2026#speakers">Speakers</a></li><li><a href="/dmc-2026#venue">Venue</a></li><li><a href="/dmc-2026#register">Register</a></li></ul></div>
+    <div class="fb"><a href="/" class="fb-logo"><img src="/assets/man-logo.png" width="164" height="48" alt="Marketers &amp; Advertisers Network (M·A·N)"></a><p>Ghana's peer-driven community for marketing and advertising professionals. Home of the Digital Marketers’ Conference.</p><div class="soc-row"><a href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a><a href="https://www.facebook.com/admarknet" target="_blank" rel="noopener noreferrer">fb</a><a href="https://vt.tiktok.com/ZSqNHyRJu/" target="_blank" rel="noopener noreferrer" title="TikTok"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V9a8.16 8.16 0 0 0 4.77 1.52V7.07a4.85 4.85 0 0 1-1-.38z"/></svg></a><a href="https://www.linkedin.com/company/mangh" target="_blank" rel="noopener noreferrer" title="LinkedIn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a></div></div>
+    <div class="fc"><h3>DMC 2026</h3><ul><li><a href="/dmc-2026">Archive</a></li><li><a href="/dmc-2026#programme">Programme</a></li><li><a href="/dmc-2026#speakers">Speakers</a></li><li><a href="/dmc-2026#venue">Venue</a></li><li><a href="/dmc-2026#recap">Recap</a></li></ul></div>
     <div class="fc"><h3>Be Part of DMC</h3><ul><li><a href="/partners">DMC 2027 partnerships</a></li></ul></div>
-    <div class="fc"><h3>MAN</h3><ul><li><a href="/#about">About MAN</a></li><li><a href="/sessions">MAN Sessions</a></li><li><a href="/#team">The Team</a></li><li><a href="/dmc-2025">DMC 2025</a></li><li><a href="/press">Press</a></li></ul></div>
-    <div class="fc fc-c"><h3>Contact</h3><div class="cl">Email</div><div class="cv"><a href="mailto:admarknet2025@gmail.com">admarknet2025@gmail.com</a></div><div class="cl">Instagram</div><div class="cv"><a href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">@admarknet</a> · <a href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">@admarknet</a></div><div class="cl">Event</div><div class="cv">21 Nov 2026 · British Council, Accra</div></div>
+    <div class="fc"><h3>MAN</h3><ul><li><a href="/#about">About MAN</a></li><li><a href="/sessions">MAN Sessions</a></li><li><a href="/opportunities">Opportunities</a></li><li><a href="/#team">The Team</a></li><li><a href="/dmc-2025">DMC 2025</a></li><li><a href="/press">Press</a></li></ul></div>
+    <div class="fc fc-c"><h3>Contact</h3><div class="cl">Contact</div><div class="cv"><a data-contact-email href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">@admarknet on Instagram</a></div><div class="cl">Instagram</div><div class="cv"><a href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">@admarknet</a> · <a href="https://instagram.com/admarknet" target="_blank" rel="noopener noreferrer">@admarknet</a></div><div class="cl">Last event</div><div class="cv">DMC 2026 · 21 Nov 2026 · British Council, Accra</div></div>
   </div>
   <div class="fb-bot"><p>© 2026 Marketers & Advertisers Network. All rights reserved.</p><div class="fb-lnks"><a href="/privacy">Privacy and Terms</a><a href="/#connect">Connect</a></div></div>
 </footer>
 </div>
-<script src="/assets/analytics.js?v=2410f050" defer></script>
+<script src="/assets/site-config.js?v=d10b2b98" defer></script>
+<script src="/assets/analytics.js?v=ccfa1123" defer></script>
 <script src="/assets/ticket-checkout.js?v=b47e36ee" defer></script>
-<script src="/assets/app.js?v=533288ad" defer></script>
+<script src="/assets/app.js?v=d4c5c28e" defer></script>
+<script src="/assets/recap.js?v=7abaa747" defer></script>
+<script src="/assets/next-session.js?v=e12daacd" defer></script>
+<script src="/assets/testimonials.js?v=9d1c073b" defer></script>
+<script src="/assets/form-guard.js?v=902cffca" defer></script>
 </body>
 </html>
