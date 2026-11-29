@@ -1045,3 +1045,15 @@ a.nav-brand{text-decoration:none}
 .next-sess [hidden],.tm-sec[hidden]{display:none!important}
 .hero-h1.hero-h1-s{font-size:clamp(36px,8vw,110px);line-height:.95}
 @media(max-width:900px){.stats-bar-inner.s3 .si{text-align:left!important;border-right:none;border-bottom:1px solid rgba(28,28,28,.1)}.stats-bar-inner.s3 .si:last-child{border-bottom:none}}
+
+/* ── DMC 2026 archive page ── */
+.arch-banner{background:var(--go);color:var(--ob);padding:14px 48px;font-size:15px;line-height:1.5;text-align:center}
+.arch-banner a{color:var(--ob);font-weight:700;text-decoration:underline;margin-left:6px}
+.arch-sec{padding:64px 48px;background:var(--cr)}
+.arch-sec .c{max-width:1120px;margin:0 auto}
+.arch-sec h2{font-size:clamp(22px,3vw,34px);font-weight:800;color:var(--ob);margin:0 0 24px}
+.arch-ph{border:2px dashed rgba(28,28,28,.28);padding:36px 28px;display:flex;flex-direction:column;gap:6px;background:rgba(28,28,28,.03)}
+.arch-ph strong{font-size:18px;color:var(--ob)}
+.arch-ph span{font-size:15px;color:rgba(28,28,28,.78)}
+.arch-ph a{color:#236963;font-weight:700}
+@media(max-width:768px){.arch-banner,.arch-sec{padding-left:24px;padding-right:24px}}
