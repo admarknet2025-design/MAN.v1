@@ -128,13 +128,13 @@
    "thumbH": 600
   },
   {
-   "slug": "hall",
-   "caption": "The main hall",
-   "alt": "A speaker at the lectern with the audience in the main hall and the DMC 2026 stage backdrop",
+   "slug": "keynote-stage",
+   "caption": "The keynote on the main stage",
+   "alt": "The keynote speaker at the lectern on the main stage in front of the Digital Marketers’ Conference 2026 backdrop, with the audience in the foreground",
    "fullW": 1600,
-   "fullH": 1089,
+   "fullH": 1000,
    "thumbW": 900,
-   "thumbH": 613
+   "thumbH": 562
   },
   {
    "slug": "panel-four",
@@ -182,9 +182,9 @@
    "thumbH": 678
   },
   {
-   "slug": "lectern-laptop",
-   "caption": "Presenting from the lectern",
-   "alt": "A speaker presenting at the lectern with a tablet in front of the DMC 2026 backdrop",
+   "slug": "keynote-close",
+   "caption": "Keynote address",
+   "alt": "The keynote speaker addressing the audience from the lectern, holding a microphone, with a tablet in front of him",
    "fullW": 1600,
    "fullH": 1067,
    "thumbW": 900,
