@@ -3,6 +3,43 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CDT1GX4GJ6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  /* Cookies stay off until the visitor accepts the cookie notice (assets/analytics.js) */
+  var gaOk = false;
+  try { gaOk = localStorage.getItem('man_analytics') === 'granted'; } catch(e) {}
+  gtag('consent', 'default', { analytics_storage: gaOk ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  gtag('js', new Date());
+
+  /* Short ?ref= codes on shared links become campaign data in GA4, e.g. mangh.org/dmc-2026?ref=li-event
+     Format: <channel>[-<detail>]. Keep this table in step with assets/links.js (the link builder). */
+  var gaCfg = {};
+  try {
+    var gaU = new URL(location.href), gaR = (gaU.searchParams.get('ref') || '').toLowerCase();
+    if (/^[a-z0-9]+(-[a-z0-9-]+)?$/.test(gaR) && !gaU.searchParams.has('utm_source')) {
+      var gaP = gaR.split('-'), gaK = gaP[0], gaD = gaP.slice(1).join('-');
+      var gaSoc = { ig: 'instagram', fb: 'facebook', tt: 'tiktok', yt: 'youtube', li: 'linkedin', x: 'x', wa: 'whatsapp', tg: 'telegram' };
+      var gaPar = { mojopay: 'mojopay', fido: 'fido', gengh: 'generation-ghana', mnotify: 'mnotify', kasad3: 'kasad3', techlabari: 'tech-labari', koin: 'koin' };
+      var gaS = gaK, gaM = 'referral-link';
+      if (gaR === 'flyer') { gaS = 'flyer'; gaM = 'flyer-share'; }
+      else if (gaR === 'wa' || gaR === 'li' || gaR === 'x') { gaS = gaSoc[gaR]; gaM = 'flyer-share'; }
+      else if (gaSoc[gaK]) { gaS = gaSoc[gaK]; gaM = 'social'; }
+      else if (gaPar[gaK]) { gaS = gaPar[gaK]; gaM = 'partner'; }
+      else if (gaK === 'spk') { gaS = 'speaker'; gaM = 'speaker'; }
+      else if (gaK === 'email') { gaS = 'email'; gaM = 'email'; }
+      else if (gaK === 'qr') { gaS = 'qr'; gaM = 'print'; }
+      gaU.searchParams.set('utm_source', gaS);
+      gaU.searchParams.set('utm_medium', gaM);
+      gaU.searchParams.set('utm_campaign', 'dmc26');
+      if (gaD && gaR !== 'flyer') gaU.searchParams.set('utm_content', gaD);
+      gaCfg.page_location = gaU.href;
+    }
+  } catch(e) {}
+  gtag('config', 'G-CDT1GX4GJ6', gaCfg);
+</script>
 <title>DMC 2027: register your interest</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Register your interest in DMC 2027 and you will hear from the Marketers &amp; Advertisers Network first when the details are ready.">
@@ -24,7 +61,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="preload" href="/assets/fonts/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/styles.css?v=9e4699bc">
+<link rel="stylesheet" href="/assets/styles.css?v=f5832d1f">
 <link rel="stylesheet" href="/assets/tools.css?v=3ab0dc9e">
 <style>
 /* Same frame as /dmc-2026-survey. The questions mirror the Google Form "DMC 2027: be first to know" one to one (wording, order, options, required). */
@@ -153,7 +190,11 @@ body{background:#0D0D0D;color:var(--cr)}
           <textarea id="in-wish" name="wish" rows="3"></textarea>
         </div>
 
-        <div class="hp" aria-hidden="true"><label for="in-fax">Leave this empty<input id="in-fax" name="fax" type="text" tabindex="-1" autocomplete="off"></label></div>
+                <div class="jconsent" data-consent>
+          <label for="in-consent"><input type="checkbox" id="in-consent" name="consent" required><span>I agree that M·A·N (Marketers &amp; Advertisers Network) may use the details I give here to tell me about DMC 2027 and M·A·N, and to contact me about it. Only the M·A·N team and the tools we use to run the site, such as Google Forms, can see them. I can withdraw my consent at any time. <a href="/privacy" target="_blank" rel="noopener">Read the privacy notice</a>.</span></label>
+          <p class="jconsent-err" role="alert" hidden>Please tick the box to agree before you send this.</p>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="in-fax">Do not fill in this field<input id="in-fax" name="fax" type="text" tabindex="-1" autocomplete="off"></label></div>
         <div>
           <button type="submit" class="btn-join" id="interestBtn">Register my interest</button>
         </div>
@@ -165,6 +206,8 @@ body{background:#0D0D0D;color:var(--cr)}
 <footer class="bk-foot">
   <p class="h26-ey by"><span>Organized by</span><a href="/" aria-label="M·A·N (Marketers &amp; Advertisers Network)"><img src="/assets/man-logo.png" width="164" height="48" alt="M·A·N"></a></p>
 </footer>
-<script src="/assets/dmc-2027.js?v=f9db8d64" defer></script>
+<script src="/assets/dmc-2027.js?v=f9f2ebbf" defer></script>
+<script src="/assets/analytics.js?v=ccfa1123" defer></script>
+<script src="/assets/form-guard.js?v=902cffca" defer></script>
 </body>
 </html>

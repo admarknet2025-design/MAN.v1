@@ -64,7 +64,7 @@
 <meta name="twitter:description" content="Marketers &amp; Advertisers Network (M·A·N) is Ghana&#x27;s peer-driven community for marketing and advertising professionals, home of DMC and MAN Sessions.">
 <meta name="twitter:image" content="https://mangh.org/assets/og-home-dmc-2026.png?v=9e252553">
 <link rel="preload" href="/assets/fonts/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/styles.css?v=9e4699bc">
+<link rel="stylesheet" href="/assets/styles.css?v=f5832d1f">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -408,7 +408,11 @@
           <label for="f-reason">What brings you to MAN? *</label>
           <textarea id="f-reason" name="reason" autocomplete="off" placeholder="2–3 sentences. Tell us about your work and what you're hoping to get from the community." required></textarea>
         </div>
-        <div class="hp" aria-hidden="true"><label for="f-fax">Leave this empty<input id="f-fax" name="fax" type="text" tabindex="-1" autocomplete="off"></label></div>
+                <div class="jconsent" data-consent>
+          <label for="f-consent"><input type="checkbox" id="f-consent" name="consent" required><span>I agree that M·A·N (Marketers &amp; Advertisers Network) may use the details I give here to review my application and to contact me about the community. Only the M·A·N team and the tools we use to run the site, such as Google Forms, can see them. I can withdraw my consent at any time. <a href="/privacy" target="_blank" rel="noopener">Read the privacy notice</a>.</span></label>
+          <p class="jconsent-err" role="alert" hidden>Please tick the box to agree before you send this.</p>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="f-fax">Do not fill in this field<input id="f-fax" name="fax" type="text" tabindex="-1" autocomplete="off"></label></div>
         <div class="jform-note">
           <span>Moderated community.</span> We review every application and respond within 3 business days. Not everyone gets in on the first application — that's by design.
         </div>
@@ -437,8 +441,9 @@
   <div class="fb-bot"><p>© 2026 Marketers & Advertisers Network. All rights reserved.</p><div class="fb-lnks"><a href="/privacy">Privacy and Terms</a><a href="/#connect">Connect</a></div></div>
 </footer>
 </div>
-<script src="/assets/analytics.js?v=2410f050" defer></script>
+<script src="/assets/analytics.js?v=ccfa1123" defer></script>
 <script src="/assets/ticket-checkout.js?v=b47e36ee" defer></script>
 <script src="/assets/app.js?v=533288ad" defer></script>
+<script src="/assets/form-guard.js?v=902cffca" defer></script>
 </body>
 </html>

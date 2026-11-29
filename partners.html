@@ -64,7 +64,7 @@
 <meta name="twitter:description" content="DMC 2026 partnerships are closed. DMC 2027 partnership interest is open: register your interest with the Marketers &amp; Advertisers Network.">
 <meta name="twitter:image" content="https://mangh.org/assets/og-image.png">
 <link rel="preload" href="/assets/fonts/archivo-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/styles.css?v=9e4699bc">
+<link rel="stylesheet" href="/assets/styles.css?v=f5832d1f">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -237,7 +237,11 @@
         </div>
         <input type="hidden" name="ref" id="p-ref" value="">
         <input type="hidden" name="page" id="p-page" value="">
-        <div class="hp" aria-hidden="true"><label for="p-fax">Leave this empty<input id="p-fax" name="fax" type="text" tabindex="-1" autocomplete="off"></label></div>
+                <div class="jconsent" data-consent>
+          <label for="p-consent"><input type="checkbox" id="p-consent" name="consent" required><span>I agree that M·A·N (Marketers &amp; Advertisers Network) may use the details I give here to reply to my partnership enquiry and to contact me about DMC partnerships. Only the M·A·N team and the tools we use to run the site, such as Google Forms, can see them. I can withdraw my consent at any time. <a href="/privacy" target="_blank" rel="noopener">Read the privacy notice</a>.</span></label>
+          <p class="jconsent-err" role="alert" hidden>Please tick the box to agree before you send this.</p>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="p-fax">Do not fill in this field<input id="p-fax" name="fax" type="text" tabindex="-1" autocomplete="off"></label></div>
         <p class="jform-note">We use these details only to follow up about partnerships. <a href="/privacy">Privacy and Terms</a></p>
         <p class="jform-note" id="p-config-note" hidden>This form is not accepting submissions yet.</p>
         <div>
@@ -260,9 +264,10 @@
   <div class="fb-bot"><p>© 2026 Marketers & Advertisers Network.</p><div class="fb-lnks"><a href="/privacy">Privacy and Terms</a><a href="/#connect">Connect</a></div></div>
 </footer>
 </div>
-<script src="/assets/analytics.js?v=2410f050" defer></script>
+<script src="/assets/analytics.js?v=ccfa1123" defer></script>
 <script src="/assets/ticket-checkout.js?v=b47e36ee" defer></script>
 <script src="/assets/partners.js?v=48a87ffd" defer></script>
 <script src="/assets/app.js?v=533288ad" defer></script>
+<script src="/assets/form-guard.js?v=902cffca" defer></script>
 </body>
 </html>

@@ -1012,3 +1012,11 @@ a.nav-brand{text-decoration:none}
 /* speaker cards on /dmc-2026: link to the speaker's own page (/speakers/<slug>) */
 .spc .sp-page{display:inline-block;margin-top:12px;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cr);text-decoration:none;border-bottom:1px solid var(--go);padding-bottom:2px}
 .spc .sp-page:hover,.spc .sp-page:focus-visible{color:var(--go)}
+
+/* consent tick box on every form that collects personal details (assets/form-guard.js) */
+.jconsent{margin:6px 0 18px}
+.jconsent label{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.55;color:rgba(28,28,28,.82);cursor:pointer}
+.jconsent input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--te);flex:none}
+.jconsent a{color:var(--te);text-decoration:underline}
+.jconsent.bad label{color:#b3361f}
+.jconsent-err{margin:8px 0 0;font-size:13px;font-weight:600;color:#b3361f}
