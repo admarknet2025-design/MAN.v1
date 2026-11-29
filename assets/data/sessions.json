@@ -9,10 +9,5 @@
     "date": "",
     "format": "",
     "registerUrl": ""
-  },
-  "trackRecord2026": [
-    { "quarter": "Q1 · Jan–Mar", "topic": "AI in Marketing", "speaker": "Dennis Agarko", "format": "Virtual" },
-    { "quarter": "Q2 · Apr–Jun", "topic": "How To Get Hired", "speaker": "Akosua Oppong-Mensah", "format": "Virtual" },
-    { "quarter": "Q3 · Jul–Sep", "topic": "AMA", "speaker": "Stephen Naasei Boadi", "format": "In-Person" }
-  ]
+  }
 }
