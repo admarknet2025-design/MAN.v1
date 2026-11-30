@@ -1,0 +1,60 @@
+{
+  "_readme": "In the News. Only entries with approved: true are shown. Each entry is a LINK to the original article: outlet, headline, date (YYYY-MM-DD or empty), event (DMC 2025, DMC 2026, MAN Sessions, DMC 2027), a one-line summary in our own words (never the article's text), url (https only). Do not copy article text or photos and do not use outlet logos without permission. Entries with approved: false are candidates found on the web that Michael has not yet approved. If date is empty the date is not shown. All five entries were checked against the live articles on 30 Nov 2026.",
+  "entries": [
+    {
+      "id": "techlabari-dmc-2026",
+      "outlet": "Tech Labari",
+      "headline": "Ghana's Digital Marketers Hosted Their 2026 Event in Accra to Talk Career, Team and Craft",
+      "date": "2026-11-23",
+      "event": "DMC 2026",
+      "summary": "A report on DMC 2026 at the British Council, Accra: the Build Yourself, Build Your Team and Build Your Work strands, the keynote, panels and breakout sessions.",
+      "url": "https://techlabari.com/ghanas-digital-marketers-hosted-their-2026-event-in-accra-to-talk-career-team-and-craft/",
+      "approved": true,
+      "source": "Checked against the live article on 30 Nov 2026 (published 23 Nov 2026; Tech Labari credits \"Labari AI, Joseph-Albert Kuuire\"). Link supplied by Michael Newlove."
+    },
+    {
+      "id": "kasad3-dmc-2026",
+      "outlet": "Kasad3",
+      "headline": "Built To Scale - Digital Marketers Conference 2026 Takes Place In Accra",
+      "date": "2026-11-28",
+      "event": "DMC 2026",
+      "summary": "A report on DMC 2026 at the British Council, Accra, covering the keynote, presentations, panels and networking.",
+      "url": "https://kasad3.com/built-to-scale-digital-marketers-conference-2026-takes-place-in-accra/",
+      "approved": true,
+      "source": "Checked against the live article on 30 Nov 2026 (published 28 Nov 2026; page title as shown). Its own on-page headline is \"Built to Scale: DMC2026 Equips Ghana’s Digital Marketers, Advertisers and Communicators to Grow Beyond Limits\". Kasad3 is a DMC 2026 media partner. Link supplied by Michael Newlove."
+    },
+    {
+      "id": "techlabari-dmc-2025",
+      "outlet": "Tech Labari",
+      "headline": "Digital Marketers Conference Convenes at Google AI Center To Discuss The Future of Digital Marketing",
+      "date": "2025-12-01",
+      "event": "DMC 2025",
+      "summary": "A report on DMC 2025 at the Google AI Community Center in Accra, including the opening keynote and the panels on AI in marketing.",
+      "url": "https://techlabari.com/digital-marketers-conference-convenes-at-google-ai-center-to-discuss-the-future-of-digital-marketing/",
+      "approved": true,
+      "source": "Checked against the live article on 30 Nov 2026: published 1 Dec 2025. It credits Denalis Digital as organiser, \"in conjunction with\" M·A·N, and gives the date as 29 November (the event was 28 November 2025). Approved by Michael Newlove, 30 Nov 2026."
+    },
+    {
+      "id": "myghanadaily-dmc-2025-success",
+      "outlet": "My Ghana Daily",
+      "headline": "2025 Digital Marketers' Conference Records Massive Success at Google AI Community Center",
+      "date": "2025-11-29",
+      "event": "DMC 2025",
+      "summary": "A recap of DMC 2025 at the Google AI Community Center in Accra: the keynote and the panel sessions.",
+      "url": "https://myghanadaily.com/2025-digital-marketers-conference-records-massive-success-at-google-ai-community-center/",
+      "approved": true,
+      "source": "Checked against the live article on 30 Nov 2026 (published 29 Nov 2025, by \"KAKNews\"). Names Denalis Digital; does not mention M·A·N. Approved by Michael Newlove, 30 Nov 2026."
+    },
+    {
+      "id": "myghanadaily-dmc-2025-preview",
+      "outlet": "My Ghana Daily",
+      "headline": "Digital Marketers' Conference 2025 to Spotlight Africa's Digital Renaissance",
+      "date": "2025-11-11",
+      "event": "DMC 2025",
+      "summary": "A preview of DMC 2025, giving its date and its theme, Digital Renaissance: Igniting Growth & Innovation in the African Market.",
+      "url": "https://myghanadaily.com/digital-marketers-conference-2025-to-spotlight-africas-digital-renaissance/",
+      "approved": true,
+      "source": "Checked against the live article on 30 Nov 2026 (published 11 Nov 2025). Names Denalis Digital with SWG Marketing and lists M·A·N among the supporting partners; calls the event online-only. Approved by Michael Newlove, 30 Nov 2026."
+    }
+  ]
+}
