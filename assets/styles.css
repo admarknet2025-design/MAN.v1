@@ -1113,3 +1113,4 @@ a.nav-brand{text-decoration:none}
 .pf[hidden]{display:none!important}
 .tiers26-sec .pf-b{color:var(--ob);border-color:rgba(28,28,28,.35)}.tiers26-sec .pf-b.on{background:var(--go);color:var(--ob);border-color:var(--go)}
 @media(max-width:768px){.news-sec{padding-left:24px;padding-right:24px}}
+.news-foot a{color:#236963;font-weight:700}
