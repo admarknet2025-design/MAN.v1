@@ -1,0 +1,60 @@
+{
+  "_readme": "In the News. Only entries with approved: true are shown. Each entry is a LINK to the original article: outlet, headline, date (YYYY-MM-DD or empty), event (DMC 2025, DMC 2026, MAN Sessions, DMC 2027), a one-line summary in our own words (never the article's text), url (https only). Do not copy article text or photos and do not use outlet logos without permission. Entries with approved: false are candidates found on the web that Michael has not yet approved. If date is empty the date is not shown. TODO(michael): confirm each date and headline against the live article, then add or approve more.",
+  "entries": [
+    {
+      "id": "techlabari-dmc-2026",
+      "outlet": "Tech Labari",
+      "headline": "Ghana's Digital Marketers Hosted Their 2026 Event in Accra to Talk Career, Team and Craft",
+      "date": "",
+      "event": "DMC 2026",
+      "summary": "A report on DMC 2026 at the British Council, Accra, and its three themes: Build Yourself, Build Your Team and Build Your Work.",
+      "url": "https://techlabari.com/ghanas-digital-marketers-hosted-their-2026-event-in-accra-to-talk-career-team-and-craft/",
+      "approved": true,
+      "source": "Link supplied by Michael Newlove, 30 Nov 2026. Headline taken from the search listing; date not yet checked."
+    },
+    {
+      "id": "kasad3-dmc-2026",
+      "outlet": "Kasad3",
+      "headline": "Built To Scale: Digital Marketers Conference 2026 Takes Place in Accra",
+      "date": "",
+      "event": "DMC 2026",
+      "summary": "Coverage of DMC 2026, Built To Scale, taking place in Accra.",
+      "url": "https://kasad3.com/built-to-scale-digital-marketers-conference-2026-takes-place-in-accra/",
+      "approved": true,
+      "source": "Link supplied by Michael Newlove, 30 Nov 2026. Kasad3 is a DMC 2026 media partner. Headline is taken from the page address, not the page: TODO(michael) confirm the exact headline and date."
+    },
+    {
+      "id": "techlabari-dmc-2025",
+      "outlet": "Tech Labari",
+      "headline": "Digital Marketers Conference Convenes at Google AI Center To Discuss The Future of Digital Marketing",
+      "date": "",
+      "event": "DMC 2025",
+      "summary": "A report on the Digital Marketers' Conference held at the Google AI Community Center in Accra.",
+      "url": "https://techlabari.com/digital-marketers-conference-convenes-at-google-ai-center-to-discuss-the-future-of-digital-marketing/",
+      "approved": false,
+      "source": "Found by web search; not yet read or approved."
+    },
+    {
+      "id": "myghanadaily-dmc-2025-success",
+      "outlet": "My Ghana Daily",
+      "headline": "2025 Digital Marketers' Conference Records Massive Success at Google AI Community Center",
+      "date": "",
+      "event": "DMC 2025",
+      "summary": "A report on how DMC 2025 went at the Google AI Community Center in Accra.",
+      "url": "https://myghanadaily.com/2025-digital-marketers-conference-records-massive-success-at-google-ai-community-center/",
+      "approved": false,
+      "source": "Found by web search; not yet read or approved."
+    },
+    {
+      "id": "myghanadaily-dmc-2025-preview",
+      "outlet": "My Ghana Daily",
+      "headline": "Digital Marketers' Conference 2025 to Spotlight Africa's Digital Renaissance",
+      "date": "",
+      "event": "DMC 2025",
+      "summary": "A preview of DMC 2025 and its theme.",
+      "url": "https://myghanadaily.com/digital-marketers-conference-2025-to-spotlight-africas-digital-renaissance/",
+      "approved": false,
+      "source": "Found by web search; not yet read or approved."
+    }
+  ]
+}
