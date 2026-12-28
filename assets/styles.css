@@ -167,6 +167,7 @@ nav{position:sticky;top:0;z-index:300;background:rgba(13,13,13,.95);backdrop-fil
 .tc .tc-img{aspect-ratio:3/4}.tc .tc-img img{display:block;width:100%;height:100%;object-fit:cover}.tc .tc-img .ph-cr{width:100%;height:100%;border:none;background:#d0cab9}
 .tc-body{padding:20px 16px}
 .tc-name{font-size:16px;font-weight:800;font-variation-settings:'wdth' 112;color:var(--cr);margin-bottom:5px}
+.tc-tag{display:inline-block;padding:3px 8px;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;border:1px solid rgba(201,162,74,.55);color:var(--cr);margin:3px 0 10px}
 .tc-role{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--go);margin-bottom:10px}
 .tc-owns span{display:block;font-size:11px;color:rgba(244,239,230,.62);padding:3px 0;border-bottom:1px solid rgba(255,255,255,.05)}
 .tc-owns span:last-child{border-bottom:none}
